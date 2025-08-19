@@ -1,0 +1,100 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "location": "Orlando",
+      "phone": "555-1234",
+      "course": "Law",
+      "age": 16
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "location": "Los Angeles",
+      "phone": "555-5678",
+      "course": "Physics",
+      "age": 17
+    },
+    {
+      "id": "3",
+      "name": "Michael Brown",
+      "location": "Chicago",
+      "phone": "555-8765",
+      "course": "Chemistry",
+      "age": 16
+    },
+    {
+      "id": "4",
+      "name": "Emily Johnson",
+      "location": "Houston",
+      "phone": "555-4321",
+      "course": "Biology",
+      "age": 15
+    },
+    {
+      "id": "5",
+      "name": "David Wilson",
+      "location": "Phoenix",
+      "phone": "555-9876",
+      "course": "Computer Science",
+      "age": 18
+    },
+    {
+      "id": "6",
+      "name": "Sophia Martinez",
+      "location": "Philadelphia",
+      "phone": "555-6543",
+      "course": "English Literature",
+      "age": 17
+    },
+    {
+      "id": "7",
+      "name": "James Anderson",
+      "location": "San Antonio",
+      "phone": "555-3456",
+      "course": "History",
+      "age": 16
+    },
+    {
+      "id": "8",
+      "name": "Olivia Thomas",
+      "location": "San Diego",
+      "phone": "555-7890",
+      "course": "Art",
+      "age": 15
+    },
+    {
+      "id": "9",
+      "name": "William Jackson",
+      "location": "Dallas",
+      "phone": "555-2109",
+      "course": "Music",
+      "age": 17
+    },
+    {
+      "id": "10",
+      "name": "Liam Turner",
+      "location": "Miami",
+      "phone": "555-1122",
+      "course": "nurse",
+      "age": 18
+    },
+    {
+      "id": "efd8",
+      "name": "Liam Turner",
+      "location": "Miami",
+      "phone": "555-1122",
+      "course": "driving",
+      "age": 18
+    },
+    {
+      "id": "14",
+      "name": "Rakim Tur",
+      "location": "Dhaka",
+      "phone": "555-1122",
+      "course": "web",
+      "age": 18
+    }
+  ]
+}
